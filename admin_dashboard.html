@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard - READY GO</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="dashboard">
+    <aside class="dashboard__sidebar">
+      <h1 class="logo">ADMIN</h1>
+      <ul class="dashboard__nav">
+        <li><a href="#" class="nav-item active" data-tab="overview"><i class="fas fa-chart-pie"></i>Overview</a></li>
+        <li><a href="#" class="nav-item" data-tab="verification"><i class="fas fa-user-check"></i>Document Verification</a></li>
+        <li><a href="#" class="nav-item" data-tab="users"><i class="fas fa-users-cog"></i>User Management</a></li>
+        <li><a href="#" class="nav-item" data-tab="revenue"><i class="fas fa-wallet"></i>Platform Revenue</a></li>
+        <li><a href="#" class="nav-item" data-tab="complaints"><i class="fas fa-exclamation-circle"></i>Complaints</a></li>
+        <li><a href="#" class="nav-item" data-tab="feedback"><i class="fas fa-comment-dots"></i>App Feedback</a></li>
+        <li><a href="#" class="nav-item" data-tab="settings"><i class="fas fa-cogs"></i>Platform Settings</a></li>
+        <li><a href="admin_login.html" class="nav-item logout"><i class="fas fa-sign-out-alt"></i>Logout</a></li>
+      </ul>
+    </aside>
+
+    <main class="dashboard__main">
+      <div id="overview" class="tab-content">
+        </div>
+      <div id="verification" class="tab-content">
+        </div>
+      <div id="users" class="tab-content">
+        </div>
+      </main>
+  </div>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>

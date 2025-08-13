@@ -2,73 +2,31 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Customer Dashboard</title>
-  <link rel="stylesheet" href="css/customer_dashboard.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Dashboard - READY GO</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
-<body>
-  <div class="navbar">
-    <div class="nav-item" onclick="showTab('book')">Book Vehicle</div>
-    <div class="nav-item" onclick="showTab('profile')">Edit Profile</div>
-    <div class="nav-item" onclick="showTab('rentals')">My Rentals</div>
+<body class="theme-customer">
+  <div class="dashboard">
+    <aside class="dashboard__sidebar">
+      <h1 class="logo">READY GO</h1>
+      <ul class="dashboard__nav">
+        <li><a href="#" class="nav-item active" data-tab="dashboard"><i class="fas fa-tachometer-alt"></i>Dashboard</a></li>
+        <li><a href="#" class="nav-item" data-tab="map-search"><i class="fas fa-map-marked-alt"></i>Map Search</a></li>
+        <li><a href="#" class="nav-item" data-tab="history"><i class="fas fa-history"></i>Booking History</a></li>
+        <li><a href="#" class="nav-item" data-tab="verify"><i class="fas fa-id-card"></i>Verify Documents</a></li>
+        <li><a href="#" class="nav-item" data-tab="payment"><i class="fas fa-credit-card"></i>Payment Methods</a></li>
+        <li><a href="#" class="nav-item" data-tab="profile"><i class="fas fa-user-edit"></i>Edit Profile</a></li>
+        <li><a href="index.html" class="nav-item logout"><i class="fas fa-sign-out-alt"></i>Logout</a></li>
+      </ul>
+    </aside>
+
+    <main class="dashboard__main">
+        </main>
   </div>
 
-  <div id="book" class="tab-content">
-    <h2>Book a Vehicle</h2>
-    <form>
-      <label>Pickup Location:</label><br>
-      <input type="text" name="pickup" required><br><br>
-
-      <label>Drop Location:</label><br>
-      <input type="text" name="drop" required><br><br>
-
-      <label>Start Date:</label><br>
-      <input type="date" name="start_date" required><br><br>
-
-      <label>End Date:</label><br>
-      <input type="date" name="end_date" required><br><br>
-
-      <input type="submit" value="Book Now">
-    </form>
-  </div>
-
-  <div id="profile" class="tab-content" style="display:none">
-    <h2>Edit Profile</h2>
-    <form>
-      <label>Customer Name:</label><br>
-      <input type="text" name="cname" required><br><br>
-
-      <label>Email:</label><br>
-      <input type="email" name="email" required><br><br>
-
-      <label>Phone:</label><br>
-      <input type="text" name="phone" required><br><br>
-
-      <label>Address:</label><br>
-      <textarea name="address" rows="3" required></textarea><br><br>
-
-      <input type="submit" value="Update Profile">
-    </form>
-  </div>
-
-  <div id="rentals" class="tab-content" style="display:none">
-    <h2>My Rentals</h2>
-    <form>
-      <label>Search by Date:</label><br>
-      <input type="date" name="rental_date"><br><br>
-
-      <label>Vehicle Number (optional):</label><br>
-      <input type="text" name="vnum"><br><br>
-
-      <input type="submit" value="View Rentals">
-    </form>
-  </div>
-
-  <script>
-    function showTab(tabId) {
-      const tabs = document.querySelectorAll('.tab-content');
-      tabs.forEach(tab => tab.style.display = 'none');
-      document.getElementById(tabId).style.display = 'block';
-    }
-  </script>
+  <script src="js/script.js" defer></script>
 </body>
 </html>

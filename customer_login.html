@@ -2,23 +2,32 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Customer Login - READY GO</title>
-  <link rel="stylesheet" href="css/customer_style.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
 </head>
-<body>
-  <form action="/customer-login" method="post">
-    <h2>Customer Login</h2>
+<body class="form-page-container theme-customer">
 
-    <label for="email">Email:</label>
-    <input type="text" id="email" name="email" required>
+  <div class="form-wrapper">
+    <form action="/customer-login" method="post">
+      <h2>Customer Login</h2>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+      </div>
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="••••••••" required>
+      </div>
+      <a href="customer_dashboard.html" class="btn btn--full-width">Login</a>
+      <div class="form-links">
+        <a href="customer_register.html">Don't have an account? Register</a>
+        <a href="owner_login.html">Login as an Owner</a>
+      </div>
+    </form>
+  </div>
 
-    <label for="password">Password:</label>
-    <input type="password" id="password" name="password" required>
-
-    <input type="submit" value="Login">
-    <a href="customer_dashboard.html">Login</a>
-
-    <a href="owner_login.html">Login as Owner</a>
-  </form>
+  <script src="js/script.js" defer></script>
 </body>
 </html>
